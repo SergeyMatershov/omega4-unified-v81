@@ -1,4 +1,4 @@
-# Ω⁴-UNIFIED v81 — The Topological Origin of Physics
+﻿# Ω⁴-UNIFIED v81 — The Topological Origin of Physics
 
 **Author:** Sergey V. Matershov
 **ORCID:** [0009-0009-0641-1357](https://orcid.org/0009-0009-0641-1357)
@@ -61,6 +61,22 @@ Quick checks inside the menu:
 4  Status snapshot ............ ~2 s
 ```
 
+## Monograph PDFs
+
+The full monograph is available in seven languages in the docs/ folder:
+
+`
+docs/omega4_unified_and_review_v81_ru.pdf   Russian
+docs/omega4_unified_and_review_v81_en.pdf   English
+docs/omega4_unified_and_review_v81_be.pdf   Belarusian
+docs/omega4_unified_and_review_v81_es.pdf   Spanish
+docs/omega4_unified_and_review_v81_fr.pdf   French
+docs/omega4_unified_and_review_v81_pt.pdf   Portuguese
+docs/omega4_unified_and_review_v81_zh.pdf   Chinese
+`
+
+Short articles (11 languages), presentations (11 languages) and LaTeX sources are published
+on Zenodo: https://doi.org/10.5281/zenodo.24979019
 ## Verification
 
 The verification suite reproduces every number quoted in the monograph:
