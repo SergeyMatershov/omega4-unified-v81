@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Ω⁴-UNIFIED v81: The Topological Origin of Physics"
+abstract: >-
+  The Ω⁴-UNIFIED model links the topology of a Calabi–Yau manifold to
+  observable physics: the running of coupling constants, the supersymmetry
+  scale, fermion masses, the toponium mass and width, gravity and cosmology.
+  From a single geometric axiom (h11 = 6) the numerical structure of the
+  theory is derived, and from it predictions that can be compared with
+  experiment. The monograph is provided in seven languages (Russian, English,
+  Belarusian, Spanish, French, Portuguese, Chinese) and short articles in
+  eleven languages (adds German, Italian, Arabic, Kazakh), together with
+  complete LaTeX sources and a dependency-free Python implementation whose
+  verification suite (69 tests, 159 quantities, 36 checks, 52 formulas)
+  reproduces every number in the text.
+authors:
+  - family-names: "Matershov"
+    given-names: "Sergey V."
+    orcid: "https://orcid.org/0009-0009-0641-1357"
+version: "v81"
+date-released: 2026-11-21
+license: CC-BY-NC-ND-4.0
+keywords:
+  - theoretical physics
+  - Calabi-Yau compactification
+  - topology and physics
+  - grand unification
+  - Chern numbers
+  - Betti numbers
+  - supersymmetry
+  - toponium
+  - running couplings
+  - mathematical physics
+type: software
+repository-code: "https://github.com/USERNAME/omega4-unified"
+identifiers:
+  - type: other
+    value: "ORCID:0009-0009-0641-1357"
+    description: "Author ORCID"
+preferred-citation:
+  type: book
+  title: "Ω⁴-UNIFIED v81: The Topological Origin of Physics"
+  authors:
+    - family-names: "Matershov"
+      given-names: "Sergey V."
+      orcid: "https://orcid.org/0009-0009-0641-1357"
+  date-released: 2026-11-21
+  version: "v81"
+  license: CC-BY-NC-ND-4.0

@@ -1,0 +1,4 @@
+﻿# Core calculations need NO external dependencies (Python 3.11+).
+# Optional, for figure/document tooling only:
+numpy>=1.24
+matplotlib>=3.7
